@@ -1,0 +1,1 @@
+Steadyish wiki. Documentation lives in the wiki source tree in the main repository.
